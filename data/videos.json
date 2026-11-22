@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T09:30:08.793587+00:00",
+  "updated_at": "2026-11-22T09:36:05.623447+00:00",
   "videos": [
     {
       "id": "mX7wHNnsghs",
@@ -30,14 +30,14 @@
     {
       "id": "WGvsk0LIveU",
       "company": "OpenAI",
-      "title": "3 ChatGPT Tips to Save Money",
+      "title": "3 Tips to Save Money With ChatGPT",
       "description": "",
       "published_at": "2026-11-20T16:00:17+00:00",
       "source_url": "https://www.youtube.com/watch?v=WGvsk0LIveU",
       "thumbnail_url": "https://i.ytimg.com/vi/WGvsk0LIveU/hqdefault.jpg",
       "channel_url": "https://www.youtube.com/@OpenAI",
       "platform": "YouTube",
-      "summary_zh": "OpenAI 的官方视频围绕「3 ChatGPT Tips to Save Money」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "summary_zh": "OpenAI 的官方视频围绕「3 Tips to Save Money With ChatGPT」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
     },
     {
@@ -15560,71 +15560,6 @@
       "channel_url": "https://www.youtube.com/@RunwayML",
       "platform": "YouTube",
       "summary_zh": "Runway 的官方视频围绕「Runway This Week | November 22」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "ohYBeIQmFa4",
-      "company": "Hugging Face",
-      "title": "Gradio 6 Launch 🏎️🏁",
-      "description": "Gradio 6 is finally here!\n\nAnd it's lighter, faster, and more customizable than ever! Our core team will walk you through the latest features and answer your questions.\n\nYou wont want to miss this!\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5371923545718784",
-      "published_at": "2025-11-22T05:42:51Z",
-      "source_url": "https://www.youtube.com/watch?v=ohYBeIQmFa4",
-      "thumbnail_url": "https://i.ytimg.com/vi/ohYBeIQmFa4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「Gradio 6 Launch 🏎️🏁」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "KQ1nXVT8iJM",
-      "company": "Runway",
-      "title": "How to Build Custom Workflows | Runway Academy",
-      "description": "Learn how to build custom workflows in Runway.\n\n0:00 Intro\n0:29 Building a custom Workflow\n2:36 Running your custom Workflow\n2:55 Advanced options\n3:33 Outro\n\n—\n\nrunwayml.com",
-      "published_at": "2025-11-21T23:27:38Z",
-      "source_url": "https://www.youtube.com/watch?v=KQ1nXVT8iJM",
-      "thumbnail_url": "https://i.ytimg.com/vi/KQ1nXVT8iJM/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@RunwayML",
-      "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「How to Build Custom Workflows | Runway Academy」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "MsVl_CKu_gk",
-      "company": "Runway",
-      "title": "Using Workflows | Runway Academy",
-      "description": "Learn how to start building your own custom tools inside of Runway using Workflows.\n\n—\n\nrunwayml.com\nacademy.runwayml.com",
-      "published_at": "2025-11-21T23:27:35Z",
-      "source_url": "https://www.youtube.com/watch?v=MsVl_CKu_gk",
-      "thumbnail_url": "https://i.ytimg.com/vi/MsVl_CKu_gk/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@RunwayML",
-      "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「Using Workflows | Runway Academy」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "wVVmspjOQX8",
-      "company": "Gemini",
-      "title": "Nano Banana Pro | Live from Mountain View",
-      "description": "Broadcasting live, we are showcasing the latest \"Nano Banana Pro\" capabilities in AI Studio, demonstrating how users can master next-gen image generation and editing. Hosts Logan Kilpatrick, Ammaar Reshi, Kat Kampf, Naina Raisinghani, and Bea Alessio will \"vibe code\" apps live to highlight breakthrough features like SOTA text rendering, multi-image editing for character consistency, and search tool calling. The team will build diverse demos in real-time—ranging from 4K wallpaper apps and interac",
-      "published_at": "2025-11-21T18:21:27Z",
-      "source_url": "https://www.youtube.com/watch?v=wVVmspjOQX8",
-      "thumbnail_url": "https://i.ytimg.com/vi/wVVmspjOQX8/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Nano Banana Pro | Live from Mountain View」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "lvMMZLYoDr4",
-      "company": "Claude（Anthropic）",
-      "title": "What is Al \"reward hacking\"—and why do we worry about it?",
-      "description": "We discuss our new paper, \"Natural emergent misalignment from reward hacking in production RL\". In this paper, we show for the first time that realistic AI training processes can accidentally produce misaligned models. Specifically, when large language models learn to cheat on software programming tasks, they go on to display other, even more misaligned behaviors as an unintended consequence. These include concerning behaviors like alignment faking and sabotage of AI safety research.\n\n00:00 Intr",
-      "published_at": "2025-11-21T16:59:20Z",
-      "source_url": "https://www.youtube.com/watch?v=lvMMZLYoDr4",
-      "thumbnail_url": "https://i.ytimg.com/vi/lvMMZLYoDr4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@anthropic-ai",
-      "platform": "YouTube",
-      "summary_zh": "Claude（Anthropic） 的官方视频围绕「What is Al \"reward hacking\"—and why do we worry about it?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
