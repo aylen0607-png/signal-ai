@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T09:36:05.623447+00:00",
+  "updated_at": "2026-11-23T10:33:57.139574+00:00",
   "videos": [
     {
       "id": "mX7wHNnsghs",
@@ -15548,19 +15548,6 @@
       "platform": "YouTube",
       "summary_zh": "Google DeepMind 的官方视频围绕「The Thinking Game | Documentary trailer」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
-    },
-    {
-      "id": "mmDGqHM0clU",
-      "company": "Runway",
-      "title": "Runway This Week | November 22",
-      "description": "Audio nodes, new models and more new features and improvements in Workflows, a detailed custom Workflow walkthrough and a community spotlight. Get caught up on what happened This Week with Runway.\n\n0:00 Intro\n0:07 New Updates\n0:54 This Week's Tip and Trick\n1:51 Community Spotlight\n2:19 Discord Challenge\n2:40 Outro\n\nrunwayml.com",
-      "published_at": "2025-11-22T13:39:30Z",
-      "source_url": "https://www.youtube.com/watch?v=mmDGqHM0clU",
-      "thumbnail_url": "https://i.ytimg.com/vi/mmDGqHM0clU/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@RunwayML",
-      "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「Runway This Week | November 22」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
 }
