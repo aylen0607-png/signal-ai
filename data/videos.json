@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-11-25T11:03:41.371780+00:00",
+  "updated_at": "2026-11-26T10:41:08.199546+00:00",
   "videos": [
+    {
+      "id": "C6DENY3rgqg",
+      "company": "OpenAI",
+      "title": "You had us at Deployed",
+      "description": "",
+      "published_at": "2026-11-25T23:50:43+00:00",
+      "source_url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
+      "thumbnail_url": "https://i.ytimg.com/vi/C6DENY3rgqg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「You had us at Deployed」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "A4UNP-axGHU",
+      "company": "OpenAI",
+      "title": "How your dot can keep work moving while you’re away",
+      "description": "",
+      "published_at": "2026-11-25T18:21:11+00:00",
+      "source_url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
+      "thumbnail_url": "https://i.ytimg.com/vi/A4UNP-axGHU/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How your dot can keep work moving while you’re away」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "kfGYU_-SuaE",
+      "company": "OpenAI",
+      "title": "School Day | Make a day do anything with ChatGPT  (Official)",
+      "description": "",
+      "published_at": "2026-11-25T16:45:33+00:00",
+      "source_url": "https://www.youtube.com/watch?v=kfGYU_-SuaE",
+      "thumbnail_url": "https://i.ytimg.com/vi/kfGYU_-SuaE/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「School Day | Make a day do anything with ChatGPT  (Official)」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "hwKct_1ilEQ",
+      "company": "OpenAI",
+      "title": "Finances in ChatGPT: A Beginner’s Guide",
+      "description": "",
+      "published_at": "2026-11-25T14:00:28+00:00",
+      "source_url": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/hwKct_1ilEQ/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Finances in ChatGPT: A Beginner’s Guide」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "1u0hTd86_HU",
       "company": "OpenAI",
@@ -30,15 +82,15 @@
     {
       "id": "K8rdrWQRd20",
       "company": "Google DeepMind",
-      "title": "The brain helped us build AI. Now AI is explaining the brain.",
+      "title": "How AI is finding the hidden rules of the human brain",
       "description": "",
       "published_at": "2026-11-24T17:51:08+00:00",
       "source_url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
       "thumbnail_url": "https://i.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
       "channel_url": "https://www.youtube.com/@GoogleDeepMind",
       "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「The brain helped us build AI. Now AI is explaining the brain」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+      "summary_zh": "Google DeepMind 的官方视频围绕「How AI is finding the hidden rules of the human brain」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
     },
     {
       "id": "2DUJ2whBJRM",
@@ -15599,58 +15651,6 @@
       "channel_url": "https://www.youtube.com/@GoogleDeepMind",
       "platform": "YouTube",
       "summary_zh": "Google DeepMind 的官方视频围绕「The Thinking Game | Available to watch for free on @googledeepmind」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
-    },
-    {
-      "id": "oxwsizy1Spw",
-      "company": "Hugging Face",
-      "title": "Inference Providers: Best Way to Build with Open Source Models",
-      "description": "Create your account Today 👉 https://huggingface.short.gy/join\n\nLearn how to call open-source AI models through one consistent Hugging Face Inference Providers API: run chat completions with LLMs, generate images, and create embeddings with real Python examples. Choose models and providers from the Hub, reuse OpenAI-compatible clients, compare pricing, and deploy to production—swap models or providers with one line and use free monthly credits with zero Hugging Face markup.\n\n---\n🤓 *Topics Covered",
-      "published_at": "2025-11-26T05:15:04Z",
-      "source_url": "https://www.youtube.com/watch?v=oxwsizy1Spw",
-      "thumbnail_url": "https://i.ytimg.com/vi/oxwsizy1Spw/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「Inference Providers: Best Way to Build with Open Source Models」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "3hNc22-PCWw",
-      "company": "Gemini",
-      "title": "Behind the scenes of how Gemini 3 in Search can code Interactive simulations for you",
-      "description": "Ever struggled to understand a complex concept? We’re introducing a game-changer with Gemini 3 in Search that uses a coding agent to build bespoke, interactive simulations and tools on the fly. We brought together some of our team to give you a behind-the-scenes look. #GoogleSearch #Gemini3",
-      "published_at": "2025-11-25T20:57:41Z",
-      "source_url": "https://www.youtube.com/watch?v=3hNc22-PCWw",
-      "thumbnail_url": "https://i.ytimg.com/vi/3hNc22-PCWw/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Behind the scenes of how Gemini 3 in Search can code Interactive simulations for you」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "r4-hXO7MLVU",
-      "company": "Google DeepMind",
-      "title": "AlphaFold: The 50-year grand challenge cracked by AI",
-      "description": "For half a century, scientists struggled to predict how proteins fold. A puzzle at the heart of understanding life and curing disease. Then, five years ago, the #alphafold team cracked the code.\n\nSince then, more than 3 million researchers across 190+ countries have used AlphaFold’s freely available database of 200 million+ protein structures, accelerating discoveries in everything from drug design to disease-resistant crops, bee conservation, and plastic-eating enzymes.\n\nLearn more: https://dee",
-      "published_at": "2025-11-25T15:46:49Z",
-      "source_url": "https://www.youtube.com/watch?v=r4-hXO7MLVU",
-      "thumbnail_url": "https://i.ytimg.com/vi/r4-hXO7MLVU/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「AlphaFold: The 50-year grand challenge cracked by AI」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
-    },
-    {
-      "id": "d95J8yzvjbQ",
-      "company": "Google DeepMind",
-      "title": "The Thinking Game | Full documentary | Tribeca Film Festival official selection",
-      "description": "The inside story of the AI breakthrough that won a Nobel Prize.\n\n--\n\nThe Thinking Game takes you on a journey into the heart of leading AI lab DeepMind, capturing a team striving to unravel the mysteries of intelligence and life itself.\n\nFilmed over five years by the award winning team behind AlphaGo, the documentary examines how DeepMind co-founder Demis Hassabis’s extraordinary beginnings shaped his lifelong pursuit of artificial general intelligence. It chronicles the rigorous process of scie",
-      "published_at": "2025-11-25T15:44:20Z",
-      "source_url": "https://www.youtube.com/watch?v=d95J8yzvjbQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/d95J8yzvjbQ/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「The Thinking Game | Full documentary | Tribeca Film Festival official selection」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
     }
   ]
