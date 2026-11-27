@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-26T10:41:08.199546+00:00",
+  "updated_at": "2026-11-27T10:42:48.632883+00:00",
   "videos": [
+    {
+      "id": "SUP5rlVHI0Y",
+      "company": "Hugging Face",
+      "title": "Simple Scaling of Swarms viaCooperative Multi-agent RL",
+      "description": "",
+      "published_at": "2026-11-27T09:09:34+00:00",
+      "source_url": "https://www.youtube.com/watch?v=SUP5rlVHI0Y",
+      "thumbnail_url": "https://i.ytimg.com/vi/SUP5rlVHI0Y/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「Simple Scaling of Swarms viaCooperative Multi-agent RL」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "C6DENY3rgqg",
       "company": "OpenAI",
@@ -15587,71 +15600,6 @@
       "platform": "YouTube",
       "summary_zh": "Google DeepMind 的官方视频围绕「AlphaFold: Grand challenge to Nobel Prize | John Jumper」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "b9qPMHpyZ5Q",
-      "company": "Gemini",
-      "title": "Google Gemini: Mr. Fuzzy’s Big Adventure",
-      "description": "With Veo and Nano Banana Pro in Gemini, it’s easy to experiment, get creative, and see where your ideas take ewe.\n\nTry it now: https://gemini.google.com/\nLearn more about Gemini 3: https://gemini.google/about/\nFollow Gemini on Instagram: https://www.instagram.com/googlegemini/\nLearn about our free pro plan for students: https://gemini.google/students",
-      "published_at": "2025-11-27T05:04:31Z",
-      "source_url": "https://www.youtube.com/watch?v=b9qPMHpyZ5Q",
-      "thumbnail_url": "https://i.ytimg.com/vi/b9qPMHpyZ5Q/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Google Gemini: Mr. Fuzzy’s Big Adventure」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "-P4GR7s9ots",
-      "company": "Gemini",
-      "title": "Gemini 3 is now in the Gemini app. See what's new with these 3 prompts",
-      "description": "Have you tried Gemini 3 Pro yet? Discover what’s new with Gemini by trying these three prompts.\n\n- Plan a 3-day trip to Rome: Uses Visual Layout to provide an immersive, visual itinerary for you to explore, powered by Gemini 3's multimodal capabilities.\n\n- Ask Gemini about the Van Gogh gallery: Uses Dynamic View and advanced agentic coding capabilities to create an interactive interface where you can tap, scroll, and learn.\n\n- Organize your inbox: The Gemini Agent can help with tedious, multi-st",
-      "published_at": "2025-11-26T23:00:15Z",
-      "source_url": "https://www.youtube.com/watch?v=-P4GR7s9ots",
-      "thumbnail_url": "https://i.ytimg.com/vi/-P4GR7s9ots/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Gemini 3 is now in the Gemini app. See what's new with these 3 prompts」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "fOxC44g8vig",
-      "company": "Claude（Anthropic）",
-      "title": "Claude Agent Skills Explained",
-      "description": "Agent Skills are organized folders that package expertise that Claude can automatically invoke when relevant to the task at hand.\n\nJoin the Claude Developer Discord - https://anthropic.com/discord\nLearn more about Agent Skills - https://www.claude.com/blog/skills\n\n00:06 Introducing Agent Skills\n00:30 How Agent Skills work\n01:08 Agent Skills vs Claude.md\n01:42 Agent Skills vs MCP Servers\n02:05 Agent Skills vs Subagents\n02:33 Putting it all together\n02:48 Summary",
-      "published_at": "2025-11-26T22:09:15Z",
-      "source_url": "https://www.youtube.com/watch?v=fOxC44g8vig",
-      "thumbnail_url": "https://i.ytimg.com/vi/fOxC44g8vig/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@anthropic-ai",
-      "platform": "YouTube",
-      "summary_zh": "Claude（Anthropic） 的官方视频围绕「Claude Agent Skills Explained」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "tHpoeIra9Fw",
-      "company": "Gemini",
-      "title": "Vibe coding with Gemini 3 launch recap",
-      "description": "Missed our Gemini 3 vibe coding  livestream? We’ve condensed the chaos and creativity into one essential recap. \n\nWatch the team and special guests put Gemini 3 to the test live—building games in one shot, vibe coding in AI Studio, and revealing our next-gen agentic platform. See how the model handles complex reasoning and real-time app generation without breaking a sweat. Here’s what they covered:\n\n- One-Shot Games: Watch Gemini 3 build a working Flight Simulator (complete with a \"Sponsored by ",
-      "published_at": "2025-11-26T22:01:15Z",
-      "source_url": "https://www.youtube.com/watch?v=tHpoeIra9Fw",
-      "thumbnail_url": "https://i.ytimg.com/vi/tHpoeIra9Fw/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Vibe coding with Gemini 3 launch recap」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "DOeKS84G0kI",
-      "company": "Google DeepMind",
-      "title": "The Thinking Game | Available to watch for free on @googledeepmind",
-      "description": "The Thinking Game captured our teams for over 5 years as they navigated the complex challenges of the protein folding problem – culminating in a Nobel Prize-awarded breakthrough. Stream the film for free now on our channel: https://youtu.be/d95J8yzvjbQ",
-      "published_at": "2025-11-26T17:21:11Z",
-      "source_url": "https://www.youtube.com/watch?v=DOeKS84G0kI",
-      "thumbnail_url": "https://i.ytimg.com/vi/DOeKS84G0kI/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「The Thinking Game | Available to watch for free on @googledeepmind」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
     }
   ]
 }
