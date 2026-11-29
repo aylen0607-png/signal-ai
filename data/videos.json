@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:04:32.806500+00:00",
+  "updated_at": "2026-11-29T10:05:49.749952+00:00",
   "videos": [
     {
       "id": "oFI3ohzJDTY",
@@ -15587,32 +15587,6 @@
       "platform": "YouTube",
       "summary_zh": "Hugging Face 的官方视频围绕「LeRobot Worldwide Hackathon」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "by5fLFWz9h4",
-      "company": "Gemini",
-      "title": "Nano Banana Pro launch recap",
-      "description": "Missed the Nano Banana Pro live launch? We’ve got you covered. 🍌✨\n\nIn this recap from our launch day live, you’ll hear everything you need to know about our newest model in under 10 minutes. \n\n- Multilingual Text Rendering: See how the model handles complex scripts (like Urdu) and design layouts with perfect accuracy.\n- Reasoning with Gemini 3 Pro: Watch the model turn a YouTube video into a step-by-step \"WikiHow\" style guide.\n- Visual & Spatial Design: From creating menus with \"Bay Area prices\"",
-      "published_at": "2025-11-28T16:03:24Z",
-      "source_url": "https://www.youtube.com/watch?v=by5fLFWz9h4",
-      "thumbnail_url": "https://i.ytimg.com/vi/by5fLFWz9h4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Nano Banana Pro launch recap」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "-pGs0btGmgY",
-      "company": "Google DeepMind",
-      "title": "AlphaFold: Grand challenge to Nobel Prize | John Jumper",
-      "description": "Five years ago, AlphaFold 2 solved the protein structure prediction problem, unlocking new avenues of biological research and providing our first major proof point that AI can be a powerful tool to advance science and cure disease. The profound scientific and societal value of this work was even recognized in 2024 with the Nobel Prize in Chemistry. In this episode, Hannah is joined by John Jumper, one of the most instrumental scientists behind AlphaFold. He shares stories about his Nobel win, th",
-      "published_at": "2025-11-28T14:17:37Z",
-      "source_url": "https://www.youtube.com/watch?v=-pGs0btGmgY",
-      "thumbnail_url": "https://i.ytimg.com/vi/-pGs0btGmgY/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「AlphaFold: Grand challenge to Nobel Prize | John Jumper」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
 }
