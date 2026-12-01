@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-11-30T11:23:15.720335+00:00",
+  "updated_at": "2026-12-01T18:59:35.230831+00:00",
   "videos": [
+    {
+      "id": "OMJP67YRNXc",
+      "company": "Google DeepMind",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "description": "",
+      "published_at": "2026-12-01T17:05:42+00:00",
+      "source_url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+      "thumbnail_url": "https://i.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
+      "platform": "YouTube",
+      "summary_zh": "Google DeepMind 的官方视频围绕「CellGemma: Simulating how cells respond to drugs」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "MVKPIriZS9w",
+      "company": "ElevenLabs",
+      "title": "Build a Self-Improving Agent with ElevenAgents Architect",
+      "description": "",
+      "published_at": "2026-12-01T11:59:06+00:00",
+      "source_url": "https://www.youtube.com/watch?v=MVKPIriZS9w",
+      "thumbnail_url": "https://i.ytimg.com/vi/MVKPIriZS9w/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@ElevenLabs",
+      "platform": "YouTube",
+      "summary_zh": "ElevenLabs 的官方视频围绕「Build a Self-Improving Agent with ElevenAgents Architect」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "xIISDN1iFe8",
+      "company": "Hugging Face",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "description": "",
+      "published_at": "2026-11-30T19:17:07+00:00",
+      "source_url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "thumbnail_url": "https://i.ytimg.com/vi/xIISDN1iFe8/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「Neurips2026 ML Intern Repro Hackathon: Modal Office Hours」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "S01Brt-Svdw",
+      "company": "OpenAI",
+      "title": "4 years of ChatGPT",
+      "description": "",
+      "published_at": "2026-11-30T18:46:13+00:00",
+      "source_url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "thumbnail_url": "https://i.ytimg.com/vi/S01Brt-Svdw/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「4 years of ChatGPT」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "BOk4ltxJGHc",
+      "company": "Runway",
+      "title": "How to Make Realistic AI Videos (Seedance 2.5)",
+      "description": "",
+      "published_at": "2026-11-30T17:15:29+00:00",
+      "source_url": "https://www.youtube.com/watch?v=BOk4ltxJGHc",
+      "thumbnail_url": "https://i.ytimg.com/vi/BOk4ltxJGHc/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@RunwayML",
+      "platform": "YouTube",
+      "summary_zh": "Runway 的官方视频围绕「How to Make Realistic AI Videos (Seedance 2.5)」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "mjCzwfAA7uo",
+      "company": "Hugging Face",
+      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+      "description": "",
+      "published_at": "2026-11-30T15:38:27+00:00",
+      "source_url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
+      "thumbnail_url": "https://i.ytimg.com/vi/mjCzwfAA7uo/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「Hugging Face Journal Club: Idea basins and how agents explore ideas」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "oFI3ohzJDTY",
       "company": "Hugging Face",
@@ -15547,45 +15625,6 @@
       "channel_url": "https://www.youtube.com/@GoogleDeepMind",
       "platform": "YouTube",
       "summary_zh": "Google DeepMind 的官方视频围绕「What does ancient bridge building and AI have in common?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "KzB0ywf4V-E",
-      "company": "Google DeepMind",
-      "title": "What’s new in Gemini 3?",
-      "description": "ICYMI: Gemini 3 is out now. Here’s what you need to know. \n\n🧠 State-of-the-art reasoning and multimodal capabilities\n🍌 Nano Banana Pro for image generation and editing\n💻 Google Antigravity for agentic coding\n\nLearn more at https://deepmind.google",
-      "published_at": "2025-12-01T14:21:29Z",
-      "source_url": "https://www.youtube.com/watch?v=KzB0ywf4V-E",
-      "thumbnail_url": "https://i.ytimg.com/vi/KzB0ywf4V-E/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「What’s new in Gemini 3?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "ei2PsDpPbB4",
-      "company": "Runway",
-      "title": "Introducing Gen-4.5 | Runway",
-      "description": "Introducing our new frontier video generation model, Runway Gen-4.5 (previously known as Whisper Thunder aka David). It has been ranked the world's best video model in the Artificial Analysis leaderboard, surpassing all other AI video models.\n\nGen-4.5 is state-of-the-art and sets a new standard for video generation motion quality, prompt adherence and visual fidelity. The model excels at understanding and executing complex, sequenced instructions. You can specify detailed camera choreography, in",
-      "published_at": "2025-12-01T14:15:32Z",
-      "source_url": "https://www.youtube.com/watch?v=ei2PsDpPbB4",
-      "thumbnail_url": "https://i.ytimg.com/vi/ei2PsDpPbB4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@RunwayML",
-      "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「Introducing Gen-4.5 | Runway」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "3DxVq6Phn5o",
-      "company": "Hugging Face",
-      "title": "LeRobot Worldwide Hackathon",
-      "description": "We are LIVE! LeRobot Wolrdwild Hackathon is turning the world into one giant AI robotics lab!\nWe’re living in wild times. The “ChatGPT moment” for robotics might be just around the corner. Help shape an open and accessible future!\n30+ hours to build, explore, and push the limits of AI Robotics\n90+ cities hosting local hackathons\nTeam up, connect, and make something incredible\n🤗 LeRobot Documentation: https://huggingface.co/docs/lerobot",
-      "published_at": "2025-12-01T11:45:13Z",
-      "source_url": "https://www.youtube.com/watch?v=3DxVq6Phn5o",
-      "thumbnail_url": "https://i.ytimg.com/vi/3DxVq6Phn5o/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「LeRobot Worldwide Hackathon」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
     }
   ]
