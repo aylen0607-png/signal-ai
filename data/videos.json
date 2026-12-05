@@ -1,6 +1,162 @@
 {
-  "updated_at": "2026-12-04T03:00:24.929522+00:00",
+  "updated_at": "2026-12-05T10:27:22.798810+00:00",
   "videos": [
+    {
+      "id": "v_8JKG3rwQc",
+      "company": "OpenAI",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "description": "",
+      "published_at": "2026-12-04T22:31:42+00:00",
+      "source_url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
+      "thumbnail_url": "https://i.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How GoDaddy scales security with OpenAI Daybreak」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "HyOg_PdrvGg",
+      "company": "OpenAI",
+      "title": "Getting started with dots",
+      "description": "",
+      "published_at": "2026-12-04T18:00:05+00:00",
+      "source_url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+      "thumbnail_url": "https://i.ytimg.com/vi/HyOg_PdrvGg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Getting started with dots」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "82q_tzFR-BI",
+      "company": "OpenAI",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "description": "",
+      "published_at": "2026-12-04T16:00:37+00:00",
+      "source_url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+      "thumbnail_url": "https://i.ytimg.com/vi/82q_tzFR-BI/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How GoDaddy scales security with OpenAI Daybreak」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "vX42g62FDIY",
+      "company": "ElevenLabs",
+      "title": "Build with Image & Video API",
+      "description": "",
+      "published_at": "2026-12-04T15:34:45+00:00",
+      "source_url": "https://www.youtube.com/watch?v=vX42g62FDIY",
+      "thumbnail_url": "https://i.ytimg.com/vi/vX42g62FDIY/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@ElevenLabs",
+      "platform": "YouTube",
+      "summary_zh": "ElevenLabs 的官方视频围绕「Build with Image & Video API」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "3fdXzARBH3s",
+      "company": "Google DeepMind",
+      "title": "How 1 photo can teach a robot a brand-new task",
+      "description": "",
+      "published_at": "2026-12-04T14:51:39+00:00",
+      "source_url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
+      "thumbnail_url": "https://i.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
+      "platform": "YouTube",
+      "summary_zh": "Google DeepMind 的官方视频围绕「How 1 photo can teach a robot a brand-new task」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
+    {
+      "id": "la8wDFOcAbM",
+      "company": "OpenAI",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "description": "",
+      "published_at": "2026-12-04T07:00:38+00:00",
+      "source_url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+      "thumbnail_url": "https://i.ytimg.com/vi/la8wDFOcAbM/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "Y0TCFh57s2A",
+      "company": "OpenAI",
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+      "description": "",
+      "published_at": "2026-12-04T07:00:26+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+      "thumbnail_url": "https://i.ytimg.com/vi/Y0TCFh57s2A/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "7WAElql7uJM",
+      "company": "OpenAI",
+      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+      "description": "",
+      "published_at": "2026-12-04T07:00:15+00:00",
+      "source_url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+      "thumbnail_url": "https://i.ytimg.com/vi/7WAElql7uJM/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "rjs6HzIq_xc",
+      "company": "OpenAI",
+      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+      "description": "",
+      "published_at": "2026-12-04T07:00:12+00:00",
+      "source_url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+      "thumbnail_url": "https://i.ytimg.com/vi/rjs6HzIq_xc/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "tivikEpFTIY",
+      "company": "OpenAI",
+      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+      "description": "",
+      "published_at": "2026-12-04T07:00:10+00:00",
+      "source_url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+      "thumbnail_url": "https://i.ytimg.com/vi/tivikEpFTIY/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Build your first Site | Getting Started with ChatGPT Sites · Ep. 1」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "2Dn7iRX1S5U",
+      "company": "Hugging Face",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "description": "",
+      "published_at": "2026-12-04T06:43:24+00:00",
+      "source_url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
+      "thumbnail_url": "https://i.ytimg.com/vi/2Dn7iRX1S5U/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "Rfe_6ItDEiI",
+      "company": "OpenAI",
+      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "description": "",
+      "published_at": "2026-12-04T03:46:51+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「A peek inside the Innovation Lab | OpenAI at AWS re:Invent」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "1Wg2EFB9hvs",
       "company": "OpenAI",
@@ -428,19 +584,6 @@
       "channel_url": "https://www.youtube.com/@OpenAI",
       "platform": "YouTube",
       "summary_zh": "OpenAI 的官方视频围绕「Cooking with Codex: Ep. 2」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "2Dn7iRX1S5U",
-      "company": "Hugging Face",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "description": "",
-      "published_at": "2026-12-01T19:15:58+00:00",
-      "source_url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "thumbnail_url": "https://i.ytimg.com/vi/2Dn7iRX1S5U/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
     },
     {
@@ -15951,19 +16094,6 @@
       "platform": "YouTube",
       "summary_zh": "Claude（Anthropic） 的官方视频围绕「Anthropic’s philosopher answers your questions」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
-    },
-    {
-      "id": "WsGVXiWzTpI",
-      "company": "OpenAI",
-      "title": "Build Hour: Agent Memory Patterns",
-      "description": "AI agents don’t just reason — they remember. In this Build Hour, we deep-dive into context engineering techniques that enable agents to maintain short-term and long-term memory, personalize interactions, and operate reliably across long-running workflows.\n\n\nEmre Okcular (Solutions Architect) covers:\n• Why memory matters: stability, personalization, and long-running agent workflows\n• Short-term memory patterns: Sessions, context trimming, compaction, summarization\n• Long-term memory patterns: sta",
-      "published_at": "2025-12-04T20:28:02Z",
-      "source_url": "https://www.youtube.com/watch?v=WsGVXiWzTpI",
-      "thumbnail_url": "https://i.ytimg.com/vi/WsGVXiWzTpI/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@OpenAI",
-      "platform": "YouTube",
-      "summary_zh": "OpenAI 的官方视频围绕「Build Hour: Agent Memory Patterns」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
     }
   ]
 }
