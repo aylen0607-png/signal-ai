@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-06T10:09:11.368648+00:00",
+  "updated_at": "2026-12-07T11:16:45.815210+00:00",
   "videos": [
+    {
+      "id": "yZS9o1nhwBw",
+      "company": "Hugging Face",
+      "title": "Don't Train the Model, Evolve the Harness",
+      "description": "",
+      "published_at": "2026-12-07T04:47:21+00:00",
+      "source_url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "thumbnail_url": "https://i.ytimg.com/vi/yZS9o1nhwBw/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「Don't Train the Model, Evolve the Harness」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
+    },
     {
       "id": "v_8JKG3rwQc",
       "company": "OpenAI",
