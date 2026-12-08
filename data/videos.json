@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-07T11:16:45.815210+00:00",
+  "updated_at": "2026-12-08T13:00:20.431822+00:00",
   "videos": [
+    {
+      "id": "rS0mS78XcGY",
+      "company": "OpenAI",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "description": "",
+      "published_at": "2026-12-07T20:26:37+00:00",
+      "source_url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "thumbnail_url": "https://i.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How FurtherAI builds AI agents for insurance with GPT-6」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
     {
       "id": "yZS9o1nhwBw",
       "company": "Hugging Face",
