@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-09T14:35:28.758562+00:00",
+  "updated_at": "2026-12-10T16:40:36.375769+00:00",
   "videos": [
+    {
+      "id": "4kjsPvttfi8",
+      "company": "ElevenLabs",
+      "title": "Introducing Voice Changer v2 for developers",
+      "description": "",
+      "published_at": "2026-12-10T15:16:47+00:00",
+      "source_url": "https://www.youtube.com/watch?v=4kjsPvttfi8",
+      "thumbnail_url": "https://i.ytimg.com/vi/4kjsPvttfi8/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@ElevenLabs",
+      "platform": "YouTube",
+      "summary_zh": "ElevenLabs 的官方视频围绕「Introducing Voice Changer v2 for developers」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
+    {
+      "id": "8Goad9DKtM0",
+      "company": "OpenAI",
+      "title": "Build decision workflows with Decisions API",
+      "description": "",
+      "published_at": "2026-12-09T21:33:10+00:00",
+      "source_url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "thumbnail_url": "https://i.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Build decision workflows with Decisions API」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "Gvnnxfutqwg",
+      "company": "ElevenLabs",
+      "title": "Introducing Memory in ElevenAgents",
+      "description": "",
+      "published_at": "2026-12-09T18:35:49+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Gvnnxfutqwg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Gvnnxfutqwg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@ElevenLabs",
+      "platform": "YouTube",
+      "summary_zh": "ElevenLabs 的官方视频围绕「Introducing Memory in ElevenAgents」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
+    {
+      "id": "Inf8K0wTALQ",
+      "company": "OpenAI",
+      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+      "description": "",
+      "published_at": "2026-12-09T18:14:05+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Inf8K0wTALQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/Inf8K0wTALQ/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Who can build for the web? Netlify’s Matt Biilmann on Codex」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "q3b7xJ_6svY",
+      "company": "OpenAI",
+      "title": "How coding agents like Codex are expanding Netlify’s audience",
+      "description": "",
+      "published_at": "2026-12-09T18:10:59+00:00",
+      "source_url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+      "thumbnail_url": "https://i.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How coding agents like Codex are expanding Netlify’s audience」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "5dsbNngehvs",
       "company": "OpenAI",
@@ -17,14 +82,14 @@
     {
       "id": "r7la6t59MWo",
       "company": "Runway",
-      "title": "First Look at HappyWan | Runway",
+      "title": "First Look at HappyWan",
       "description": "",
       "published_at": "2026-12-08T23:18:55+00:00",
       "source_url": "https://www.youtube.com/watch?v=r7la6t59MWo",
       "thumbnail_url": "https://i.ytimg.com/vi/r7la6t59MWo/hqdefault.jpg",
       "channel_url": "https://www.youtube.com/@RunwayML",
       "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「First Look at HappyWan | Runway」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "summary_zh": "Runway 的官方视频围绕「First Look at HappyWan」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
     },
     {
@@ -16133,32 +16198,6 @@
       "platform": "YouTube",
       "summary_zh": "Claude（Anthropic） 的官方视频围绕「Why is a philosopher working in AI?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "UALxgn1MnZo",
-      "company": "Google DeepMind",
-      "title": "Google DeepMind robotics lab tour with Hannah Fry",
-      "description": "In this episode, we open the archives on host Hannah Fry’s visit to our California robotics lab. Filmed earlier this year, Hannah interacts with a new set of robots—those that don't just see, but think, plan, and do. Watch as the team goes behind the scenes to test the limits of generalization, challenging robots to handle unseen objects autonomously.\n\nLearn more about our most recent models: https://deepmind.google/models/gemini-robotics/\n\n____\n\nPresenter: Professor Hannah Fry\nVideo editor: Ant",
-      "published_at": "2025-12-10T16:20:20Z",
-      "source_url": "https://www.youtube.com/watch?v=UALxgn1MnZo",
-      "thumbnail_url": "https://i.ytimg.com/vi/UALxgn1MnZo/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
-      "platform": "YouTube",
-      "summary_zh": "Google DeepMind 的官方视频围绕「Google DeepMind robotics lab tour with Hannah Fry」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "wpmlqPQQy5s",
-      "company": "Claude（Anthropic）",
-      "title": "Why treat AI models well?",
-      "description": "What happens when we're uncertain if AI deserves moral consideration? Anthropic researcher Amanda Askell explains why treating AI models well matters.",
-      "published_at": "2025-12-09T16:04:09Z",
-      "source_url": "https://www.youtube.com/watch?v=wpmlqPQQy5s",
-      "thumbnail_url": "https://i.ytimg.com/vi/wpmlqPQQy5s/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@anthropic-ai",
-      "platform": "YouTube",
-      "summary_zh": "Claude（Anthropic） 的官方视频围绕「Why treat AI models well?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
     }
   ]
 }
