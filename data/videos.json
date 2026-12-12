@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-11T17:55:09.688204+00:00",
+  "updated_at": "2026-12-12T16:45:18.089350+00:00",
   "videos": [
+    {
+      "id": "jgPRijtENYI",
+      "company": "OpenAI",
+      "title": "GPT-6.3 Astra at work",
+      "description": "",
+      "published_at": "2026-12-11T22:21:53+00:00",
+      "source_url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "thumbnail_url": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「GPT-6.3 Astra at work」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "w8gtRpm40QA",
+      "company": "OpenAI",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "description": "",
+      "published_at": "2026-12-11T21:26:27+00:00",
+      "source_url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "thumbnail_url": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "DGDYHz6j2-8",
+      "company": "OpenAI",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "description": "",
+      "published_at": "2026-12-11T21:07:55+00:00",
+      "source_url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "thumbnail_url": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Audio and Video Understanding in GPT-6.3 Astra」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "i-dwTuumiPA",
+      "company": "OpenAI",
+      "title": "GPT-6.3 Astra made this entire video",
+      "description": "",
+      "published_at": "2026-12-11T19:26:15+00:00",
+      "source_url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "thumbnail_url": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「GPT-6.3 Astra made this entire video」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "0WppbTW8nb4",
+      "company": "OpenAI",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "description": "",
+      "published_at": "2026-12-11T19:22:27+00:00",
+      "source_url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "thumbnail_url": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「GPT-6.3 Astra can perceive motion and sound directly」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "DqJv5m-Tr6s",
+      "company": "OpenAI",
+      "title": "Introducing GPT-6.3 Astra",
+      "description": "",
+      "published_at": "2026-12-11T18:59:32+00:00",
+      "source_url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "thumbnail_url": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Introducing GPT-6.3 Astra」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
     {
       "id": "bh7FcWQdr7A",
       "company": "OpenAI",
@@ -16223,45 +16301,6 @@
       "channel_url": "https://www.youtube.com/@Google",
       "platform": "YouTube",
       "summary_zh": "Gemini 的官方视频围绕「Introducing Gemini's speech-to-speech translation capabilities」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "qgcn4jlGcko",
-      "company": "Hugging Face",
-      "title": "How to use Hugging Face 🤗 models on VS Code",
-      "description": "",
-      "published_at": "2025-12-12T10:57:39Z",
-      "source_url": "https://www.youtube.com/watch?v=qgcn4jlGcko",
-      "thumbnail_url": "https://i.ytimg.com/vi/qgcn4jlGcko/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「How to use Hugging Face 🤗 models on VS Code」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "8JXwrVQQ4jw",
-      "company": "OpenAI",
-      "title": "10 years.",
-      "description": "",
-      "published_at": "2025-12-11T21:33:02Z",
-      "source_url": "https://www.youtube.com/watch?v=8JXwrVQQ4jw",
-      "thumbnail_url": "https://i.ytimg.com/vi/8JXwrVQQ4jw/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@OpenAI",
-      "platform": "YouTube",
-      "summary_zh": "OpenAI 的官方视频围绕「10 years」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "PLyCki2K0Lg",
-      "company": "Claude（Anthropic）",
-      "title": "Why we built—and donated—the Model Context Protocol (MCP)",
-      "description": "Anthropic's Stuart Ritchie speaks with co-creator David Soria Parra about the development of the Model Context Protocol (MCP), an open standard to connect AI to external tools and services—and why Anthropic is donating it to the Linux Foundation.\n\n00:00 - What is MCP?\n01:21 - The problem MCP solves\n02:46 - The USB-C analogy\n03:45 - How MCP began\n05:36 - What makes MCP different\n08:05 - Community adoption\n09:54 - Standards without mandates\n11:05 - From Anthropic hackathon to Hacker News\n13:37 - T",
-      "published_at": "2025-12-11T20:14:58Z",
-      "source_url": "https://www.youtube.com/watch?v=PLyCki2K0Lg",
-      "thumbnail_url": "https://i.ytimg.com/vi/PLyCki2K0Lg/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@anthropic-ai",
-      "platform": "YouTube",
-      "summary_zh": "Claude（Anthropic） 的官方视频围绕「Why we built—and donated—the Model Context Protocol (MCP)」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
