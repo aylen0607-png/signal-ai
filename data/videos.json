@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-15T21:28:21.521880+00:00",
+  "updated_at": "2026-12-16T13:21:12.326453+00:00",
   "videos": [
+    {
+      "id": "kqsnjxIbCTg",
+      "company": "Google DeepMind",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "description": "",
+      "published_at": "2026-12-16T12:05:24+00:00",
+      "source_url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "thumbnail_url": "https://i.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
+      "platform": "YouTube",
+      "summary_zh": "Google DeepMind 的官方视频围绕「Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
+    },
+    {
+      "id": "gDcIGyv1BKI",
+      "company": "Google DeepMind",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "description": "",
+      "published_at": "2026-12-16T10:28:33+00:00",
+      "source_url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "thumbnail_url": "https://i.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@GoogleDeepMind",
+      "platform": "YouTube",
+      "summary_zh": "Google DeepMind 的官方视频围绕「Proving passive 3D quantum memory with Gemini 4 and Lean」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "dh-zHx-YEYU",
+      "company": "OpenAI",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "description": "",
+      "published_at": "2026-12-16T09:30:28+00:00",
+      "source_url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+      "thumbnail_url": "https://i.ytimg.com/vi/dh-zHx-YEYU/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "8wvDmeVVdVY",
+      "company": "OpenAI",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "description": "",
+      "published_at": "2026-12-16T09:30:27+00:00",
+      "source_url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+      "thumbnail_url": "https://i.ytimg.com/vi/8wvDmeVVdVY/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "AcJdHN6pkE8",
+      "company": "OpenAI",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "description": "",
+      "published_at": "2026-12-16T09:30:25+00:00",
+      "source_url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "thumbnail_url": "https://i.ytimg.com/vi/AcJdHN6pkE8/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How Deutsche Telekom is transforming telecommunications with OpenAI」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "M3dDhUOHmF4",
+      "company": "OpenAI",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "description": "",
+      "published_at": "2026-12-16T09:30:11+00:00",
+      "source_url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "thumbnail_url": "https://i.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "JGBJpRMZ7iQ",
+      "company": "OpenAI",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "description": "",
+      "published_at": "2026-12-16T09:30:10+00:00",
+      "source_url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "v7i4x1S1PqQ",
       "company": "OpenAI",
@@ -16497,32 +16588,6 @@
       "platform": "YouTube",
       "summary_zh": "Hugging Face 的官方视频围绕「Claude Code can generate AI images for your apps/websites with 🤗 Hugging Face」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "_48dZSXkUCA",
-      "company": "Hugging Face",
-      "title": "How to use Hugging Face models on VS Code Copilot",
-      "description": "Links\n---\nInstall the VS Code extension: https://marketplace.visualstudio.com/items?itemName=HuggingFace.huggingface-vscode-chat\nCheck out Inference Providers here: https://huggingface.co/docs/inference-providers/en/index",
-      "published_at": "2025-12-15T23:00:53Z",
-      "source_url": "https://www.youtube.com/watch?v=_48dZSXkUCA",
-      "thumbnail_url": "https://i.ytimg.com/vi/_48dZSXkUCA/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「How to use Hugging Face models on VS Code Copilot」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "2AyAlE99_-A",
-      "company": "Runway",
-      "title": "Research Demo Day 2025 | Runway",
-      "description": "00:00 Introduction\n00:31 Gen-4.5 Updates\n04:36 General World Models\n06:21 GWM-1\n08:20 GWM Worlds\n12:31 GWM Avatars\n17:47 GWM Robotics\n21:34 Outro\n\nDecember 11, 2025\n\nLearn more about GWM-1: https://runwayml.com/research/introducing-runway-gwm-1\n\n—\n\nrunwayml.com",
-      "published_at": "2025-12-15T22:05:51Z",
-      "source_url": "https://www.youtube.com/watch?v=2AyAlE99_-A",
-      "thumbnail_url": "https://i.ytimg.com/vi/2AyAlE99_-A/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@RunwayML",
-      "platform": "YouTube",
-      "summary_zh": "Runway 的官方视频围绕「Research Demo Day 2025 | Runway」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
 }
