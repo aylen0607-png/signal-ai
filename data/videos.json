@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:40:27.822130+00:00",
+  "updated_at": "2026-12-20T07:50:22.112304+00:00",
   "videos": [
     {
       "id": "2Lx_Bgd7ILo",
@@ -16561,19 +16561,6 @@
       "channel_url": "https://www.youtube.com/@huggingface",
       "platform": "YouTube",
       "summary_zh": "Hugging Face 的官方视频围绕「HuggingChat | Chat with Open Models」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "EbT94Hx5zLo",
-      "company": "Gemini",
-      "title": "Give your graphics a glow-up with Search ✨",
-      "description": "Want a custom 3D glass graphic wrapped in holiday lights? This two-step process uses Nano Banana and Veo 3.1:\n\n1️⃣ Create: Open the Google app, press Lens, tap the 🍌, add your image, and ask it to: “transform the [image] into a 3d glass gradient wrapped with christmas lights, set against a dark gradient blue background.”\n\n2️⃣ Animate: Pro/Ultra users, upload the new image to Gemini, select “Create videos (Veo 3.1),” and add the prompt: “the camera pushes backward and the [image] spins to its ori",
-      "published_at": "2025-12-19T21:18:46Z",
-      "source_url": "https://www.youtube.com/watch?v=EbT94Hx5zLo",
-      "thumbnail_url": "https://i.ytimg.com/vi/EbT94Hx5zLo/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Give your graphics a glow-up with Search ✨」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
