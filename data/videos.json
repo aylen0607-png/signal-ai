@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-21T08:40:45.910966+00:00",
+  "updated_at": "2026-12-22T08:40:55.284969+00:00",
   "videos": [
+    {
+      "id": "Q1ZCj4CJ8-o",
+      "company": "OpenAI",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "description": "",
+      "published_at": "2026-12-21T19:00:34+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "thumbnail_url": "https://i.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How Qodo uses GPT-6 to improve AI code review」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "xEXg5UPsouw",
+      "company": "OpenAI",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "description": "",
+      "published_at": "2026-12-21T17:25:22+00:00",
+      "source_url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "thumbnail_url": "https://i.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Last One Out | A Skydive Holiday Short」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "Fe1KhJWR-UI",
+      "company": "OpenAI",
+      "title": "The future of game development",
+      "description": "",
+      "published_at": "2026-12-21T14:12:43+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「The future of game development」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "X4SyCMN4P8Y",
+      "company": "OpenAI",
+      "title": "How physicists are using GPT-Ada",
+      "description": "",
+      "published_at": "2026-12-21T14:12:19+00:00",
+      "source_url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+      "thumbnail_url": "https://i.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「How physicists are using GPT-Ada」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "k6k-l4MAPCg",
+      "company": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "description": "",
+      "published_at": "2026-12-21T14:10:11+00:00",
+      "source_url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+      "thumbnail_url": "https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Introducing OpenAI Voyager」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
     {
       "id": "OA4coY6IbQ4",
       "company": "OpenAI",
@@ -43,15 +108,15 @@
     {
       "id": "2Lx_Bgd7ILo",
       "company": "OpenAI",
-      "title": "What’s new with GPT-6.3 Astra?",
+      "title": "GPT-6.3 Astra explained for beginners",
       "description": "",
       "published_at": "2026-12-18T23:37:19+00:00",
       "source_url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
       "thumbnail_url": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
       "channel_url": "https://www.youtube.com/@OpenAI",
       "platform": "YouTube",
-      "summary_zh": "OpenAI 的官方视频围绕「What’s new with GPT-6.3 Astra?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+      "summary_zh": "OpenAI 的官方视频围绕「GPT-6.3 Astra explained for beginners」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
     },
     {
       "id": "dsZYoxcd_zQ",
@@ -16613,19 +16678,6 @@
       "channel_url": "https://www.youtube.com/@Google",
       "platform": "YouTube",
       "summary_zh": "Gemini 的官方视频围绕「Easy holiday animation tricks with Search ❄️」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "KZWY1lQlZG4",
-      "company": "Hugging Face",
-      "title": "HuggingChat | Chat with Open Models",
-      "description": "---\n⏰ *Timestamps*\n0:00:00 - Intro  \n0:00:09 - Overview of Hugging Chat  \n0:00:54 - Using OmniRouter  \n0:02:14 - Exploring the HF MCP server  \n0:03:50 - Dynamic Spaces  \n0:04:26 - Searching models and documentation from chat  \n0:06:17 - New docs chat bubble  \n0:07:21 - Connecting custom MCP servers  \n0:07:57 - Usage and pricing overview",
-      "published_at": "2025-12-21T23:00:21Z",
-      "source_url": "https://www.youtube.com/watch?v=KZWY1lQlZG4",
-      "thumbnail_url": "https://i.ytimg.com/vi/KZWY1lQlZG4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「HuggingChat | Chat with Open Models」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
