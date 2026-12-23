@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-22T08:40:55.284969+00:00",
+  "updated_at": "2026-12-23T08:36:28.552338+00:00",
   "videos": [
+    {
+      "id": "Ja10jidCRf8",
+      "company": "OpenAI",
+      "title": "Create live music videos with Skydive",
+      "description": "",
+      "published_at": "2026-12-22T21:00:18+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Create live music videos with Skydive」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "LTjFyjJPhA0",
+      "company": "OpenAI",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "description": "",
+      "published_at": "2026-12-22T19:48:07+00:00",
+      "source_url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "thumbnail_url": "https://i.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "3Zat8CbqKqw",
+      "company": "OpenAI",
+      "title": "What's new in ChatGPT for Financial Services",
+      "description": "",
+      "published_at": "2026-12-22T19:47:14+00:00",
+      "source_url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "thumbnail_url": "https://i.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「What's new in ChatGPT for Financial Services」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
+    {
+      "id": "XBz1yGo2NH4",
+      "company": "OpenAI",
+      "title": "What happens when writing code gets easy?",
+      "description": "",
+      "published_at": "2026-12-22T19:00:30+00:00",
+      "source_url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+      "thumbnail_url": "https://i.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「What happens when writing code gets easy?」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
+    {
+      "id": "Jve84wTiwgg",
+      "company": "ElevenLabs",
+      "title": "5 Things to Know about ElevenAgents",
+      "description": "",
+      "published_at": "2026-12-22T18:47:27+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Jve84wTiwgg",
+      "thumbnail_url": "https://i.ytimg.com/vi/Jve84wTiwgg/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@ElevenLabs",
+      "platform": "YouTube",
+      "summary_zh": "ElevenLabs 的官方视频围绕「5 Things to Know about ElevenAgents」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "Q1ZCj4CJ8-o",
       "company": "OpenAI",
@@ -16627,58 +16692,6 @@
       "platform": "YouTube",
       "summary_zh": "Hugging Face 的官方视频围绕「How to contribute to Open Source - 7 EASY steps 🤗」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "0qj6NrcPT6E",
-      "company": "Gemini",
-      "title": "Introducing Generative UI in Google Search",
-      "description": "Gemini 3 Pro is now available in Google Search for everyone in the U.S, bringing state-of-the-art reasoning power to tackle your toughest questions and unlocking Generative UI—a new capability that creates bespoke, interactive experiences on the fly. Whether you’re trying to visualize a complex concept like the 3-body problem in physics or create a tool like a mortgage calculator, Gemini 3 creates dynamic layouts and custom tools tailored specifically to your question. In this video, you’ll hear",
-      "published_at": "2025-12-22T23:28:48Z",
-      "source_url": "https://www.youtube.com/watch?v=0qj6NrcPT6E",
-      "thumbnail_url": "https://i.ytimg.com/vi/0qj6NrcPT6E/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Introducing Generative UI in Google Search」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
-    },
-    {
-      "id": "tz9m9JtAGNw",
-      "company": "Gemini",
-      "title": "Create interactive visuals with Gemini 3 in Google Search",
-      "description": "Gemini 3 is our most intelligent model to help you with your toughest questions. It brings state-of-the-art reasoning and deep multimodal understanding to unlock dynamic layouts, simulations and interactive tools — all tailored to your specific questions. The experience is now available to everyone in the U.S. in Search, starting with AI Mode when you select the “Thinking with 3 Pro” model from the dropdown menu.\n#GoogleGemini #Gemini3 \n\nSubscribe to our Channel: https://www.youtube.com/google\nF",
-      "published_at": "2025-12-22T22:06:50Z",
-      "source_url": "https://www.youtube.com/watch?v=tz9m9JtAGNw",
-      "thumbnail_url": "https://i.ytimg.com/vi/tz9m9JtAGNw/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Create interactive visuals with Gemini 3 in Google Search」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "把技术能力翻译为用户能感知的结果，并补充可信的验证线索；这比单独强调模型指标更易形成传播。"
-    },
-    {
-      "id": "6bttVzM1tps",
-      "company": "OpenAI",
-      "title": "Kirana Store with ChatGPT",
-      "description": "Turn your hard work into something big, with ChatGPT.\n\n🎧: “Ajib Dastan Hai Yeh” by Lata Mangeshkar [Saregama Music]",
-      "published_at": "2025-12-22T19:44:02Z",
-      "source_url": "https://www.youtube.com/watch?v=6bttVzM1tps",
-      "thumbnail_url": "https://i.ytimg.com/vi/6bttVzM1tps/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@OpenAI",
-      "platform": "YouTube",
-      "summary_zh": "OpenAI 的官方视频围绕「Kirana Store with ChatGPT」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
-    },
-    {
-      "id": "rmgk28j3Fqc",
-      "company": "Gemini",
-      "title": "Easy holiday animation tricks with Search ❄️",
-      "description": "Want to make your own custom holiday graphic like this G? Here’s the two-step process:\n\n1️⃣ Open the Google app, press Lens, tap the 🍌, and ask it to “reimagine this [image] fully white made out of snow, floating in front of a Christmas tree outdoors.”\n2️⃣ Then Pro/Ultra users can upload the new snowy image to Gemini, select “Create videos (Veo 3.1),” and add the animation prompt: “[image] rotates and returns to the same spot. snow falling.”\n\n#GoogleGemini #GoogleSearch #Veo",
-      "published_at": "2025-12-22T18:59:37Z",
-      "source_url": "https://www.youtube.com/watch?v=rmgk28j3Fqc",
-      "thumbnail_url": "https://i.ytimg.com/vi/rmgk28j3Fqc/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@Google",
-      "platform": "YouTube",
-      "summary_zh": "Gemini 的官方视频围绕「Easy holiday animation tricks with Search ❄️」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
     }
   ]
 }
