@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-28T09:36:08.668767+00:00",
+  "updated_at": "2026-12-29T09:20:20.031186+00:00",
   "videos": [
+    {
+      "id": "9P0eQm-Jxcc",
+      "company": "Hugging Face",
+      "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
+      "description": "",
+      "published_at": "2026-12-28T18:05:16+00:00",
+      "source_url": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
+      "thumbnail_url": "https://i.ytimg.com/vi/9P0eQm-Jxcc/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@huggingface",
+      "platform": "YouTube",
+      "summary_zh": "Hugging Face 的官方视频围绕「What's new in Transformers.js 4.4? Response parsing, structured output and more」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "新品发布内容要先交代“新在哪里”，再用一个具体场景证明它为何重要；首屏信息应让受众在几秒内看懂变化。"
+    },
     {
       "id": "2_AWrXSZmZY",
       "company": "Hugging Face",
@@ -16756,19 +16769,6 @@
       "channel_url": "https://www.youtube.com/@huggingface",
       "platform": "YouTube",
       "summary_zh": "Hugging Face 的官方视频围绕「Building Agents with Smolagents」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
-      "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
-    },
-    {
-      "id": "I6Bgu2QV1D4",
-      "company": "Hugging Face",
-      "title": "How to contribute to Open Source - 7 EASY steps 🤗",
-      "description": "This video walks through the steps of making an open-source contribution,  with a practical example of fixing a bug in Trackio with Cursor.",
-      "published_at": "2025-12-28T23:00:22Z",
-      "source_url": "https://www.youtube.com/watch?v=I6Bgu2QV1D4",
-      "thumbnail_url": "https://i.ytimg.com/vi/I6Bgu2QV1D4/hqdefault.jpg",
-      "channel_url": "https://www.youtube.com/@huggingface",
-      "platform": "YouTube",
-      "summary_zh": "Hugging Face 的官方视频围绕「How to contribute to Open Source - 7 EASY steps 🤗」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
       "marketing_takeaway_zh": "用真实任务而非抽象参数展示能力。营销物料可沿用“问题—操作—结果”的三段叙事，降低新功能的理解成本。"
     }
   ]
