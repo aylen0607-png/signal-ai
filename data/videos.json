@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T09:10:18.972396+00:00",
+  "updated_at": "2026-12-31T09:09:46.359320+00:00",
   "videos": [
+    {
+      "id": "jL8TOX4IxLQ",
+      "company": "OpenAI",
+      "title": "Preview iOS apps in Codex Cloud",
+      "description": "",
+      "published_at": "2026-12-30T22:48:47+00:00",
+      "source_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+      "channel_url": "https://www.youtube.com/@OpenAI",
+      "platform": "YouTube",
+      "summary_zh": "OpenAI 的官方视频围绕「Preview iOS apps in Codex Cloud」展开，重点呈现相关产品或能力的定位、使用场景与核心价值。",
+      "marketing_takeaway_zh": "可留意官方如何选择主角、场景和视觉重点。将一个复杂能力压缩成单一、可复述的信息，是 AI 营销内容的关键。"
+    },
     {
       "id": "xEwKzkeVC-I",
       "company": "Hugging Face",
